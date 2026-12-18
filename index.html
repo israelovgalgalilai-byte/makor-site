@@ -29,14 +29,14 @@
   <h2>מה מקור עושה</h2>
   <ul>
     <li>מוצא כל מקור שצוטט במאגרים אקדמיים פתוחים ובספרייה של המוסד, ובודק שהוא קיים.</li>
-    <li>קורא את המקור המלא, ולא רק את התקציר, ומשווה כל טענה בעבודה למה שכתוב בו.</li>
+    <li>מנסה להגיע לטקסט המלא של המקור, ולא להסתפק בתקציר, ומשווה כל טענה בעבודה למה שכתוב בו. כשאין גישה לטקסט המלא, הטענה מסומנת "לא נבדק".</li>
     <li>מסמן מה נתמך, מה לא נמצא ומה מנוסח לא מדויק, עם הקטע מהמקור. ההחלטה נשארת אצל המרצה.</li>
   </ul>
 
   <h2>פרטיות</h2>
   <ul>
-    <li>העבודה נשמרת רק במחשב של המרצה.</li>
-    <li>לפני כל בדיקה נמחקים שם הסטודנט ומספר תעודת הזהות.</li>
+    <li>העבודות והדוחות נשמרים רק במחשב של המרצה.</li>
+    <li>לצורך הבדיקה, חלקים מטקסט העבודה נשלחים ל-Claude של Anthropic. לפני כן מקור מוחק את שם הסטודנט ומספר הזהות.</li>
     <li>הגישה לספרייה היא רק עם הכניסה האישית של המרצה, באתר של המוסד.</li>
   </ul>
 
@@ -45,8 +45,8 @@
 
   <section class="en" lang="en">
     <h2>Makor: citation checking for lecturers</h2>
-    <p>Makor is a desktop tool, in development in Israel, that helps lecturers and teaching assistants check student papers. For each cited source it verifies that the work exists (using open scholarly databases such as OpenAlex, Crossref and Semantic Scholar, and the lecturer's own library access), reads the full text, and compares each claim in the paper with what the source actually says. It flags claims that are unsupported or inaccurate, quotes the passage, and leaves the judgement to the lecturer.</p>
-    <p>Student papers stay on the lecturer's computer, and names and ID numbers are removed before any check.</p>
+    <p>Makor is a desktop tool, in development in Israel, that helps lecturers and teaching assistants check student papers. For each cited source it verifies that the work exists (using open scholarly databases such as OpenAlex, Crossref and Semantic Scholar, and the lecturer's own library access), tries to reach the source's full text rather than its abstract, and compares each claim in the paper with what the source says. When the full text cannot be reached, the claim is marked as not checked. It flags claims that are unsupported or inaccurate, quotes the passage, and leaves the judgement to the lecturer.</p>
+    <p>Papers and reports are stored only on the lecturer's computer. To run a check, parts of the paper's text are sent to Anthropic's Claude; before that, Makor removes the student's name and ID number.</p>
     <p>Contact: <a href="mailto:getmakor@gmail.com">getmakor@gmail.com</a></p>
   </section>
 
